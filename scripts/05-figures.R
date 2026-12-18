@@ -106,7 +106,8 @@ save_fig("fig-invariance.png",
     labs(title = "Only tidylda gives the same answer regardless of core count",
          subtitle = "Mean topic coherence against threads. A flat line means the result reproduces across machines.",
          x = "Threads", y = "Mean probabilistic coherence",
-         caption = "tidylda seeds every work item independently, so its output is bit-identical at any thread count.") +
+         caption = paste("tidylda seeds every work item independently, so its output is identical at any thread count.\n",
+                         "BigARTM differs across thread counts only by floating-point rounding, too little to show here.", sep = "")) +
     theme_bench())
 
 # --- 3. quality vs time frontier ----------------------------------------------

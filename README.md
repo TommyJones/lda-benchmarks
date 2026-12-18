@@ -64,6 +64,7 @@ Swing in mean topic coherence across 1–12 threads. Lower is more reproducible:
 | Implementation | AP | 20 Newsgroups |
 |---|---|---|
 | **tidylda** | **0.0%** | **0.0%** |
+| bigartm | 0.0% | 0.0% |
 | tomotopy | 4.1% | 4.0% |
 | sklearn | 13.8% | 8.1% |
 | mallet | 6.8% | 9.5% |
@@ -73,6 +74,10 @@ tidylda seeds every work item independently and holds the topic-count vector rea
 a pass, so its output is bit-identical at any thread count — verified by
 [`scripts/98-verify.R`](scripts/98-verify.R), which also confirms that this benchmark's
 scoring reproduces tidylda's own native R² and coherence exactly.
+
+BigARTM comes very close but is not identical: its results differ across thread counts only by
+floating-point rounding (topic-word probabilities by less than 10⁻⁶), too little to change any
+topic's top words, which is why its line and swing look flat.
 
 ### Thread scaling
 

@@ -89,9 +89,10 @@ multithreaded, on both corpora.
 
 **2. It is the only implementation whose results do not change with thread count.**
 Every other threaded engine here gives a different answer depending on how many cores it
-happened to run on.
+happened to run on. BigARTM comes very close: its differences are floating-point rounding, too
+small to move its coherence.
 
-**3. Model quality is broadly a wash.** Apart from gensim and scikit-learn, which fit
+**3. Model quality is broadly a wash.** Apart from gensim, scikit-learn and BigARTM, which fit
 noticeably worse, the engines land on top of each other on both coherence and R² — by
 margins comparable to the run-to-run noise. Read the quality columns as a cluster, not a
 ranking.
@@ -169,7 +170,8 @@ if (nrow(thr)) {
       title = "Only tidylda gives the same answer regardless of core count",
       subtitle = "Mean topic coherence against threads. A flat line means the result is reproducible across machines.",
       x = "Threads", y = "Mean probabilistic coherence",
-      caption = "tidylda's line is flat to four decimal places; it seeds every work item independently, so results are bit-identical at any thread count."
+      caption = paste("tidylda seeds every work item independently, so its output is identical at any thread count.\n",
+                      "BigARTM differs across thread counts only by floating-point rounding, too little to show here.", sep = "")
     ) +
     theme_bench()
 }
