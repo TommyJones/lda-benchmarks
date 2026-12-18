@@ -1,9 +1,9 @@
 cores: 24
 R: R version 4.6.1 (2026-06-24)
                total        used        free      shared  buff/cache   available
-Mem:           125Gi       9.4Gi       9.5Gi       149Mi       107Gi       116Gi
+Mem:           125Gi        17Gi       5.6Gi        47Mi       103Gi       108Gi
 Model name:                              Intel(R) Core(TM) i9-10920X CPU @ 3.50GHz
 Thread(s) per core:                      2
 Core(s) per socket:                      12
 Socket(s):                               1
-Linux price 6.8.0-138-generic #138-Ubuntu SMP PREEMPT_DYNAMIC Fri Jul 31 22:41:49 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+Linux price 6.8.0-155-generic #155-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 12:32:28 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux

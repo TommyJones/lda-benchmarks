@@ -1,4 +1,4 @@
 tidylda version: 0.1.1.999
 tidylda source: /home/tommy/tidylda
-tidylda git sha: 78a1f11fc6cd58588965707487bb6f6efa78a325
+tidylda git sha: 4b82f7003bb5d06ffbed45172e30f529e3773935
 tidylda working tree dirty: FALSE
